@@ -12,7 +12,7 @@ relative to `$HOME`:
 | `zsh`   | `~/.zshrc`, `~/.zshenv`, `~/.zprofile` |
 | `tmux`  | `~/.tmux.conf` and the tokyonight tmux theme |
 | `git`   | `~/.gitconfig` and the global ignore file (`~/.config/git/ignore`) |
-| `claude` | Local Claude Code plugin marketplace (`~/.claude/local-plugins`) |
+| `claude` | Global Claude Code rules (`~/.claude/CLAUDE.md`) and a local plugin marketplace (`~/.claude/local-plugins`) |
 
 ## Setup on a new machine
 
