@@ -22,7 +22,8 @@ vim.keymap.set('x', 'p', [["_dP]])
 -- Paste last yank (register 0 is untouched by deletes)
 vim.keymap.set({ 'n', 'x' }, '<leader>p', '"0p', { desc = 'Paste last yank' })
 
--- Diagnostic keymaps are handled by trouble.nvim (see custom/plugins/trouble.lua)
+-- Diagnostic list keymaps are handled by trouble.nvim (see custom/plugins/trouble.lua),
+-- the float for the diagnostic under the cursor is mapped below
 
 -- Save file
 vim.keymap.set('n', '<leader>w', ':w<CR>', { desc = 'Save current buffer' })
@@ -68,6 +69,9 @@ vim.keymap.set('n', '<C-h>', '<C-w><C-h>', { desc = 'Move focus to the left wind
 vim.keymap.set('n', '<C-l>', '<C-w><C-l>', { desc = 'Move focus to the right window' })
 vim.keymap.set('n', '<C-j>', '<C-w><C-j>', { desc = 'Move focus to the lower window' })
 vim.keymap.set('n', '<C-k>', '<C-w><C-k>', { desc = 'Move focus to the upper window' })
+
+-- Diagnostic keymaps
+vim.keymap.set('n', '<leader>e', vim.diagnostic.open_float, { desc = 'Show diagnostic under cursor' })
 
 -- Split windows
 vim.keymap.set('n', '<leader>v', '<C-w>v', { desc = 'Split window vertically' })
