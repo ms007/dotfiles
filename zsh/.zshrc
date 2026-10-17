@@ -88,7 +88,7 @@ source <(fzf --zsh)
 
 # Node Version Manager (NVM) - Loaded without picking a version for speed
 export NVM_DIR="$HOME/.nvm"
-export PATH="$NVM_DIR/versions/node/v22.14.0/bin:$PATH"
+export PATH="$NVM_DIR/versions/node/v22.23.2/bin:$PATH"
 [ -s "$NVM_DIR/nvm.sh" ] && \. "$NVM_DIR/nvm.sh" --no-use
 
 # SDKMAN
