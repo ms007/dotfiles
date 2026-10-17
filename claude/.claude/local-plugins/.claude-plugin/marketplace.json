@@ -1,0 +1,11 @@
+{
+  "name": "local",
+  "owner": { "name": "Marc Seiferle" },
+  "plugins": [
+    {
+      "name": "typescript-lsp",
+      "description": "TypeScript LSP from claude-plugins-official, with the tsserver syntax server turned off",
+      "source": "./plugins/typescript-lsp"
+    }
+  ]
+}

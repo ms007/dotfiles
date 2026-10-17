@@ -1,0 +1,24 @@
+{
+  "name": "typescript-lsp",
+  "version": "1.0.0-local.1",
+  "description": "TypeScript LSP from claude-plugins-official, with the tsserver syntax server turned off",
+  "lspServers": {
+    "typescript": {
+      "command": "typescript-language-server",
+      "args": ["--stdio"],
+      "extensionToLanguage": {
+        ".ts": "typescript",
+        ".tsx": "typescriptreact",
+        ".js": "javascript",
+        ".jsx": "javascriptreact",
+        ".mts": "typescript",
+        ".cts": "typescript",
+        ".mjs": "javascript",
+        ".cjs": "javascript"
+      },
+      "initializationOptions": {
+        "tsserver": { "useSyntaxServer": "never" }
+      }
+    }
+  }
+}

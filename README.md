@@ -12,6 +12,7 @@ relative to `$HOME`:
 | `zsh`   | `~/.zshrc`, `~/.zshenv`, `~/.zprofile` |
 | `tmux`  | `~/.tmux.conf` and the tokyonight tmux theme |
 | `git`   | `~/.gitconfig` and the global ignore file (`~/.config/git/ignore`) |
+| `claude` | Local Claude Code plugin marketplace (`~/.claude/local-plugins`) |
 
 ## Setup on a new machine
 
@@ -23,6 +24,15 @@ stow */
 ```
 
 `stow */` links every package; alternatively link selectively, e.g. `stow nvim zsh`.
+
+The `claude` package needs one more step, because Claude Code keeps its list of
+marketplaces and plugins in `~/.claude/settings.json`, which is not in this repo:
+
+```sh
+claude plugin marketplace add ~/.claude/local-plugins
+claude plugin install typescript-lsp@local --scope user
+claude plugin disable typescript-lsp@claude-plugins-official
+```
 
 ## Adding a new tool
 
