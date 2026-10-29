@@ -8,6 +8,7 @@ relative to `$HOME`:
 | Package | Contents |
 | ------- | -------- |
 | `nvim`  | Neovim config (`~/.config/nvim`), based on kickstart.nvim |
+| `nvim-omarchy` | Neovim config for [Omarchy](https://omarchy.org) (`~/.config/nvim`), Omarchy's LazyVim setup with the kickstart keymaps |
 | `kitty` | Kitty terminal config (`~/.config/kitty`) |
 | `zsh`   | `~/.zshrc`, `~/.zshenv`, `~/.zprofile` |
 | `tmux`  | `~/.tmux.conf` and the tokyonight tmux theme |
@@ -24,6 +25,19 @@ stow */
 ```
 
 `stow */` links every package; alternatively link selectively, e.g. `stow nvim zsh`.
+
+`nvim` and `nvim-omarchy` both target `~/.config/nvim`, so link only one of them
+per machine. On Omarchy (repo in `~/Projects/dotfiles`, stow is installed with
+`omarchy pkg add stow`):
+
+```sh
+mv ~/.config/nvim ~/.config/nvim.bak
+stow -d ~/Projects/dotfiles -t ~ nvim-omarchy
+```
+
+`nvim-omarchy` keeps Omarchy's own files (theme hot-reload, remote clipboard,
+`lua/plugins/theme.lua` symlink to the current Omarchy theme) unchanged, so
+Omarchy updates that touch them show up as a git diff.
 
 The `claude` package needs one more step, because Claude Code keeps its list of
 marketplaces and plugins in `~/.claude/settings.json`, which is not in this repo:
